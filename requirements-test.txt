@@ -1,0 +1,4 @@
+pytest>=8.0.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+deltalake>=0.18.0
